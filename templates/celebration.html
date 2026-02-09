@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yay! 💕 She Said Yes!</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="celebration-page">
+    <canvas id="confetti-canvas"></canvas>
+    
+    <div class="celebration-container fade-in">
+        <div class="celebration-content">
+            <div class="celebration-hearts">
+                <span class="heart-emoji">💖</span>
+                <span class="heart-emoji">💕</span>
+                <span class="heart-emoji">💗</span>
+            </div>
+            
+            <h1 class="celebration-title">Yay! 🎉</h1>
+            
+            <div class="celebration-message">
+                <p class="message-line">I'm so happy you said yes, Pavni! 😊</p>
+                <p class="message-line">You've just made me the happiest person alive! 💫</p>
+                <p class="message-line">I know that you couldn't come on Valentine's week but rest assured I have a lot of plans for you in store, baby! 🌹</p>
+                <p class="message-line">Get ready for the most romantic days ever, See you on 25th baby! Can't wait 💝</p>
+            </div>
+            
+            <!-- Photo Section -->
+            <div class="celebration-photo">
+                <div class="photo-frame">
+                    <img src="{{ url_for('static', filename='images/couple-photo.jpg') }}" alt="Our Special Moment" class="couple-photo">
+                    <div class="photo-caption">Our Beautiful Journey Together 💕</div>
+                </div>
+            </div>
+            
+            <div class="celebration-quote">
+                <p>"In all the world, there is no heart for me like yours.</p>
+                <p>In all the world, there is no love for you like mine."</p>
+                <p class="quote-author">- Maya Angelou</p>
+            </div>
+            
+            <div class="celebration-footer">
+                <p class="footer-text">With all my love, Ayush ❤️</p>
+                <div class="heart-animation">
+                    <span class="beating-heart">💕</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/confetti.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
